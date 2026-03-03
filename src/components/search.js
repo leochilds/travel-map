@@ -24,11 +24,14 @@ export class SearchComponent {
         worldMapData.features.forEach(feature => {
             const code = this.getCountryCode(feature);
             const name = this.getCountryName(feature, countryDataMap, code);
+            const countryData = this.getCountryData(feature, code, countryDataMap);
+            const alternateNames = countryData?.alternate_names || '';
             
             if (code && name && name !== 'Unknown') {
                 this.countries.push({
                     code: code,
                     name: name,
+                    alternateNames: alternateNames,
                     feature: feature
                 });
             }
@@ -127,10 +130,26 @@ export class SearchComponent {
     filterCountries(query) {
         const lowerQuery = query.toLowerCase();
         
-        this.filteredCountries = this.countries.filter(country => 
-            country.name.toLowerCase().includes(lowerQuery) ||
-            country.code.toLowerCase().includes(lowerQuery)
-        );
+        this.filteredCountries = this.countries.filter(country => {
+            // Search in country name
+            if (country.name.toLowerCase().includes(lowerQuery)) {
+                return true;
+            }
+            // Search in country code
+            if (country.code.toLowerCase().includes(lowerQuery)) {
+                return true;
+            }
+            // Search in alternate names (semicolon-separated)
+            if (country.alternateNames && country.alternateNames.length > 0) {
+                const alternates = country.alternateNames.split(';');
+                for (const alt of alternates) {
+                    if (alt.trim().toLowerCase().includes(lowerQuery)) {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        });
         
         // Limit results to 10 for performance
         this.filteredCountries = this.filteredCountries.slice(0, 10);
