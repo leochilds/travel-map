@@ -1,0 +1,8 @@
+country_code,country_name,color,pattern,status,reason,additional_info
+GBR,United Kingdom,#2ECC71,,green,Low risk - fully vaccinated population,"No travel restrictions. Last updated: 2026-03-01"
+USA,United States,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,"Pre-approved business travelers exempt from quarantine."
+FRA,France,#F39C12,,amber,Medium risk - vaccination required,"Proof of vaccination required for entry."
+CHN,China,#E74C3C,,red,High risk - travel banned,"All non-essential travel prohibited."
+DEU,Germany,#F39C12,,amber,Medium risk - vaccination required,"14-day quarantine for unvaccinated travelers."
+JPN,Japan,#F39C12,,amber,Medium risk - visa restrictions,"Business visas case-by-case."
+AUS,Australia,#2ECC71,,green,Low risk - open to vaccinated,"Fully vaccinated travelers welcome."

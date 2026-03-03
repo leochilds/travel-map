@@ -1,0 +1,259 @@
+country_code,country_name,color,pattern,status,reason,additional_info
+-99,Akrotiri Sovereign Base Area,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Ashmore and Cartier Islands,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Bajo Nuevo Bank (Petrel Is.),#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Baykonur Cosmodrome,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Bir Tawil,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Brazilian Island,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Clipperton Island,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Coral Sea Islands,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Cyprus No Mans Area,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Dhekelia Sovereign Base Area,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,France,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Indian Ocean Territories,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Kosovo,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Northern Cyprus,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Norway,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Scarborough Reef,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Serranilla Bank,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Siachen Glacier,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Somaliland,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Southern Patagonian Ice Field,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Spratly Islands,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,US Naval Base Guantanamo Bay,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+ABW,Aruba,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+AFG,Afghanistan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+AGO,Angola,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+AIA,Anguilla,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ALA,Aland,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ALB,Albania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+AND,Andorra,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ARE,United Arab Emirates,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+ARG,Argentina,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ARM,Armenia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ASM,American Samoa,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ATA,Antarctica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ATF,French Southern and Antarctic Lands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ATG,Antigua and Barbuda,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+AUS,Australia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+AUT,Austria,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+AZE,Azerbaijan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+BDI,Burundi,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BEL,Belgium,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+BEN,Benin,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BFA,Burkina Faso,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BGD,Bangladesh,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BGR,Bulgaria,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BHR,Bahrain,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+BHS,The Bahamas,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BIH,Bosnia and Herzegovina,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BLM,Saint Barthelemy,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BLR,Belarus,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+BLZ,Belize,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+BMU,Bermuda,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+BOL,Bolivia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BRA,Brazil,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+BRB,Barbados,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+BRN,Brunei,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+BTN,Bhutan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+BWA,Botswana,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CAF,Central African Republic,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CAN,Canada,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CHE,Switzerland,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+CHL,Chile,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+CHN,China,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+CIV,Ivory Coast,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CMR,Cameroon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+COD,Democratic Republic of the Congo,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+COG,Republic of the Congo,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+COK,Cook Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+COL,Colombia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+COM,Comoros,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+CPV,Cabo Verde,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+CRI,Costa Rica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CUB,Cuba,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CUW,Curaçao,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+CYM,Cayman Islands,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+CYP,Cyprus,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+CZE,Czechia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+DEU,Germany,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+DJI,Djibouti,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+DMA,Dominica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+DNK,Denmark,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+DOM,Dominican Republic,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+DZA,Algeria,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ECU,Ecuador,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+EGY,Egypt,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ERI,Eritrea,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+ESH,Western Sahara,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ESP,Spain,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+EST,Estonia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ETH,Ethiopia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+FIN,Finland,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+FJI,Fiji,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+FLK,Falkland Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+FRO,Faroe Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+FSM,Federated States of Micronesia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GAB,Gabon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GBR,United Kingdom,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+GEO,Georgia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+GGY,Guernsey,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+GHA,Ghana,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GIB,Gibraltar,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GIN,Guinea,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GMB,Gambia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GNB,Guinea-Bissau,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+GNQ,Equatorial Guinea,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GRC,Greece,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GRD,Grenada,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+GRL,Greenland,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+GTM,Guatemala,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+GUM,Guam,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+GUY,Guyana,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+HKG,Hong Kong S.A.R.,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+HMD,Heard Island and McDonald Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+HND,Honduras,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+HRV,Croatia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+HTI,Haiti,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+HUN,Hungary,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+IDN,Indonesia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+IMN,Isle of Man,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+IND,India,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+IOT,British Indian Ocean Territory,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+IRL,Ireland,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+IRN,Iran,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+IRQ,Iraq,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ISL,Iceland,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ISR,Israel,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+ITA,Italy,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+JAM,Jamaica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+JEY,Jersey,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+JOR,Jordan,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+JPN,Japan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KAZ,Kazakhstan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KEN,Kenya,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KGZ,Kyrgyzstan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KHM,Cambodia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KIR,Kiribati,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KNA,Saint Kitts and Nevis,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KOR,South Korea,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+KWT,Kuwait,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LAO,Laos,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LBN,Lebanon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LBR,Liberia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LBY,Libya,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+LCA,Saint Lucia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LIE,Liechtenstein,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+LKA,Sri Lanka,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LSO,Lesotho,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+LTU,Lithuania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+LUX,Luxembourg,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+LVA,Latvia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MAC,Macao S.A.R,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+MAF,Saint Martin,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MAR,Morocco,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MCO,Monaco,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+MDA,Moldova,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MDG,Madagascar,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MDV,Maldives,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MEX,Mexico,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MHL,Marshall Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MKD,North Macedonia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MLI,Mali,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MLT,Malta,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MMR,Myanmar,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+MNE,Montenegro,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MNG,Mongolia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MNP,Northern Mariana Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MOZ,Mozambique,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MRT,Mauritania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MSR,Montserrat,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+MUS,Mauritius,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MWI,Malawi,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+MYS,Malaysia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+NAM,Namibia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+NCL,New Caledonia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+NER,Niger,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+NFK,Norfolk Island,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+NGA,Nigeria,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+NIC,Nicaragua,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+NIU,Niue,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+NLD,Netherlands,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+NPL,Nepal,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+NRU,Nauru,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+NZL,New Zealand,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+OMN,Oman,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+PAK,Pakistan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+PAN,Panama,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PCN,Pitcairn Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PER,Peru,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PHL,Philippines,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+PLW,Palau,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PNG,Papua New Guinea,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+POL,Poland,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PRI,Puerto Rico,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PRK,North Korea,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+PRT,Portugal,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+PRY,Paraguay,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+PSE,Palestine,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+PYF,French Polynesia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+QAT,Qatar,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+ROU,Romania,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+RUS,Russia,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+RWA,Rwanda,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SAU,Saudi Arabia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SDN,Sudan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+SEN,Senegal,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SGP,Singapore,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+SGS,South Georgia and the Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SHN,Saint Helena,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SLB,Solomon Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SLE,Sierra Leone,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SLV,El Salvador,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SMR,San Marino,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SOM,Somalia,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+SPM,Saint Pierre and Miquelon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SRB,Republic of Serbia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SSD,South Sudan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+STP,São Tomé and Principe,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SUR,Suriname,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SVK,Slovakia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SVN,Slovenia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SWE,Sweden,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SWZ,eSwatini,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SXM,Sint Maarten,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+SYC,Seychelles,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+SYR,Syria,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+TCA,Turks and Caicos Islands,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+TCD,Chad,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TGO,Togo,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+THA,Thailand,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TJK,Tajikistan,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TKM,Turkmenistan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+TLS,East Timor,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TON,Tonga,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TTO,Trinidad and Tobago,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TUN,Tunisia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TUR,Turkey,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TUV,Tuvalu,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TWN,Taiwan,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+TZA,United Republic of Tanzania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+UGA,Uganda,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+UKR,Ukraine,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+UMI,United States Minor Outlying Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+URY,Uruguay,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+USA,United States of America,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
+UZB,Uzbekistan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+VAT,Vatican,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+VCT,Saint Vincent and the Grenadines,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+VEN,Venezuela,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+VGB,British Virgin Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+VIR,United States Virgin Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+VNM,Vietnam,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+VUT,Vanuatu,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+WLF,Wallis and Futuna,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+WSM,Samoa,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+YEM,Yemen,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
+ZAF,South Africa,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ZMB,Zambia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
+ZWE,Zimbabwe,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.

@@ -1,0 +1,46 @@
+{
+  "theme": {
+    "colors": {
+      "dark_1": "#000000",
+      "light_1": "#ffffff",
+      "dark_2": "#474749",
+      "light_2": "#DED6CB",
+      "accent_1": "#F2EEE9",
+      "accent_2": "#9E9A9B",
+      "accent_3": "#B2B1B1",
+      "accent_4": "#A35EC5",
+      "accent_5": "#EC1B3C",
+      "accent_6": "#F36702"
+    },
+    "fonts": {
+      "body": "Arial Nova, Arial, sans-serif",
+      "title": "Arial Nova, Arial, sans-serif"
+    }
+  },
+  "map": {
+    "defaultColor": "#DED6CB",
+    "borderColor": "#474749",
+    "borderWidth": 0.5,
+    "hoverBorderColor": "#000000",
+    "hoverBorderWidth": 1.5,
+    "projection": "mercator",
+    "zoomEnabled": true,
+    "panEnabled": true,
+    "minZoom": 1,
+    "maxZoom": 8,
+    "transitionDuration": 200
+  },
+  "legend": {
+    "position": "bottom-left",
+    "title": "Travel Status"
+  },
+  "infoPanel": {
+    "position": "right",
+    "width": "350px",
+    "title": "Country Information"
+  },
+  "data": {
+    "csvPath": "/public/data/countries.csv",
+    "worldMapPath": "/public/data/world-map.json"
+  }
+}

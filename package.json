@@ -1,0 +1,27 @@
+{
+  "name": "travel-map",
+  "version": "1.0.0",
+  "description": "Interactive world map SPA for visualizing country-specific data",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "d3": "^7.8.5",
+    "d3-geo": "^3.1.0",
+    "d3-zoom": "^3.0.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "map",
+    "visualization",
+    "d3",
+    "interactive"
+  ],
+  "author": "",
+  "license": "MIT"
+}
