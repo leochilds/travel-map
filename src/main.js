@@ -66,7 +66,24 @@ class App {
             };
 
             this.searchComponent.onCountrySelect = (country) => {
+                // Build the full country info object
+                const countryInfo = {
+                    code: country.code,
+                    name: country.name,
+                    data: this.countryDataMap.get(country.code),
+                    feature: country.feature
+                };
+                
+                // Directly update the info panel
+                this.infoPanelComponent.showCountry(countryInfo);
+                
+                // Then zoom to the country on the map
                 this.mapComponent.zoomToCountry(country.code);
+            };
+
+            this.legendComponent.onLegendItemClick = (categoryInfo) => {
+                // Display category information in the info panel
+                this.infoPanelComponent.showCategory(categoryInfo);
             };
 
             // Initialize components

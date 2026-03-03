@@ -7,6 +7,7 @@ export class LegendComponent {
         this.container = document.getElementById(containerId);
         this.config = config;
         this.legendItems = [];
+        this.onLegendItemClick = null;
     }
 
     /**
@@ -20,7 +21,7 @@ export class LegendComponent {
      * Update legend with data from CSV
      */
     updateLegend(csvData) {
-        // Extract unique combinations of status and color
+        // Extract unique combinations of status and color with metadata
         const itemsMap = new Map();
         
         csvData.forEach(row => {
@@ -31,7 +32,17 @@ export class LegendComponent {
             
             // Use label as key to avoid duplicates
             if (!itemsMap.has(label)) {
-                itemsMap.set(label, { label, color, pattern });
+                itemsMap.set(label, { 
+                    label, 
+                    color, 
+                    pattern,
+                    reason: row.reason || '',
+                    additionalInfo: row.additional_info || '',
+                    count: 1
+                });
+            } else {
+                // Increment count for existing categories
+                itemsMap.get(label).count++;
             }
         });
         
@@ -59,8 +70,8 @@ export class LegendComponent {
         // Items
         html += '<div class="legend-items">';
         
-        this.legendItems.forEach(item => {
-            html += '<div class="legend-item">';
+        this.legendItems.forEach((item, index) => {
+            html += `<div class="legend-item" data-index="${index}">`;
             
             // Color swatch
             if (item.pattern) {
@@ -81,6 +92,27 @@ export class LegendComponent {
         html += '</div>';
         
         this.container.innerHTML = html;
+        
+        // Attach click handlers
+        this.attachClickHandlers();
+    }
+    
+    /**
+     * Attach click handlers to legend items
+     */
+    attachClickHandlers() {
+        const legendItemElements = this.container.querySelectorAll('.legend-item');
+        
+        legendItemElements.forEach((element) => {
+            element.addEventListener('click', (event) => {
+                const index = parseInt(element.getAttribute('data-index'), 10);
+                const item = this.legendItems[index];
+                
+                if (this.onLegendItemClick && item) {
+                    this.onLegendItemClick(item);
+                }
+            });
+        });
     }
 
     /**

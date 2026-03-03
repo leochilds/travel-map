@@ -237,6 +237,15 @@ body {
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    padding: 0.5rem;
+    margin: -0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.legend-item:hover {
+    background-color: var(--color-accent-1);
 }
 
 .legend-color {
@@ -285,7 +294,8 @@ body {
     border-bottom: 2px solid var(--color-light-2);
 }
 
-.info-panel-country-name {
+.info-panel-country-name,
+.info-panel-category-name {
     font-family: var(--font-title);
     font-size: 1.5rem;
     font-weight: 600;

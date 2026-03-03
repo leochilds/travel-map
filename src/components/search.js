@@ -284,10 +284,55 @@ export class SearchComponent {
     }
 
     /**
+     * Get country data from the map, handling disputed territories specially
+     */
+    getCountryData(feature, countryCode, countryDataMap) {
+        if (!countryDataMap) {
+            return null;
+        }
+        
+        // For disputed territories (code -99), try to match by name
+        if (countryCode === '-99') {
+            const geoJsonName = (
+                feature.properties.name ||
+                feature.properties.NAME ||
+                feature.properties.admin ||
+                feature.properties.ADMIN ||
+                ''
+            ).toUpperCase();
+            
+            if (geoJsonName) {
+                // Try exact match first with the special key format
+                const nameKey = `-99:${geoJsonName}`;
+                const exactMatch = countryDataMap.get(nameKey);
+                if (exactMatch) {
+                    return exactMatch;
+                }
+                
+                // Try partial matching - find a CSV name that matches the GeoJSON name
+                for (const [key, value] of countryDataMap.entries()) {
+                    if (key.startsWith('-99:')) {
+                        const csvName = key.substring(4); // Remove "-99:" prefix
+                        if (geoJsonName.includes(csvName) || csvName.includes(geoJsonName)) {
+                            return value;
+                        }
+                    }
+                }
+            }
+            
+            // Fall back to regular lookup
+            return countryDataMap.get(countryCode);
+        }
+        
+        // Regular country lookup
+        return countryDataMap.get(countryCode);
+    }
+
+    /**
      * Get country name from feature
      */
     getCountryName(feature, countryDataMap, code) {
-        const countryData = countryDataMap?.get(code);
+        const countryData = this.getCountryData(feature, code, countryDataMap);
         
         if (countryData && countryData.country_name) {
             return countryData.country_name;

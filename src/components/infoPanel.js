@@ -16,7 +16,9 @@ export class InfoPanelComponent {
         // Add click handler to clear when clicking outside
         document.addEventListener('click', (event) => {
             if (!this.container.contains(event.target) && 
-                !event.target.closest('.country')) {
+                !event.target.closest('.country') &&
+                !event.target.closest('#search-container') &&
+                !event.target.closest('.legend')) {
                 this.showEmpty();
             }
         });
@@ -73,6 +75,62 @@ export class InfoPanelComponent {
             html += '</div>';
         }
         
+        html += '</div>';
+        
+        contentDiv.innerHTML = html;
+    }
+
+    /**
+     * Display category information
+     */
+    showCategory(categoryInfo) {
+        this.currentCountry = null;
+        
+        const contentDiv = this.container.querySelector('.info-panel-content');
+        
+        // Build the content HTML
+        let html = '<div class="info-panel-data info-panel-category">';
+        
+        // Header
+        html += '<div class="info-panel-header">';
+        html += `<h2 class="info-panel-category-name">${this.escapeHtml(categoryInfo.label.toUpperCase())}</h2>`;
+        
+        // Status badge
+        const statusColor = categoryInfo.color || this.config.map.defaultColor;
+        html += `<span class="info-panel-status" style="background-color: ${statusColor}; color: ${this.getContrastColor(statusColor)};">`;
+        html += this.escapeHtml(categoryInfo.label);
+        html += '</span>';
+        
+        html += '</div>';
+        
+        // Body with category information
+        html += '<div class="info-panel-body">';
+        
+        // Reason/Description
+        if (categoryInfo.reason && categoryInfo.reason.trim()) {
+            html += '<div class="info-field">';
+            html += `<div class="info-field-label">Description</div>`;
+            html += `<div class="info-field-value">${this.escapeHtml(categoryInfo.reason)}</div>`;
+            html += '</div>';
+        }
+        
+        // Additional Info
+        if (categoryInfo.additionalInfo && categoryInfo.additionalInfo.trim()) {
+            html += '<div class="info-field">';
+            html += `<div class="info-field-label">Guidance</div>`;
+            html += `<div class="info-field-value">${this.escapeHtml(categoryInfo.additionalInfo)}</div>`;
+            html += '</div>';
+        }
+        
+        // Country count
+        if (categoryInfo.count) {
+            html += '<div class="info-field">';
+            html += `<div class="info-field-label">Countries</div>`;
+            html += `<div class="info-field-value">${categoryInfo.count} ${categoryInfo.count === 1 ? 'country' : 'countries'}</div>`;
+            html += '</div>';
+        }
+        
+        html += '</div>';
         html += '</div>';
         
         contentDiv.innerHTML = html;

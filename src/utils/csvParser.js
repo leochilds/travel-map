@@ -86,6 +86,7 @@ export async function loadCSV(url) {
 
 /**
  * Transform CSV data into a map keyed by country code
+ * Also creates a secondary lookup for disputed territories by name
  */
 export function createCountryDataMap(csvData, codeField = 'country_code') {
     const map = new Map();
@@ -93,7 +94,17 @@ export function createCountryDataMap(csvData, codeField = 'country_code') {
     csvData.forEach(row => {
         const code = row[codeField];
         if (code) {
-            map.set(code.toUpperCase(), row);
+            const upperCode = code.toUpperCase();
+            
+            // For disputed territories with code -99, store by name as well
+            if (upperCode === '-99' && row.country_name) {
+                // Store with a special key format: "-99:NAME"
+                const nameKey = `-99:${row.country_name.toUpperCase()}`;
+                map.set(nameKey, row);
+            }
+            
+            // Always store by code (last one wins for duplicates)
+            map.set(upperCode, row);
         }
     });
     

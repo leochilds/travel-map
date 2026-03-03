@@ -152,7 +152,7 @@ export class MapComponent {
      */
     getCountryColor(feature) {
         const countryCode = this.getCountryCode(feature);
-        const countryData = this.countryDataMap?.get(countryCode);
+        const countryData = this.getCountryData(feature, countryCode);
         
         if (countryData && countryData.color) {
             // Check if it's a pattern
@@ -185,11 +185,56 @@ export class MapComponent {
     }
 
     /**
+     * Get country data from the map, handling disputed territories specially
+     */
+    getCountryData(feature, countryCode) {
+        if (!this.countryDataMap) {
+            return null;
+        }
+        
+        // For disputed territories (code -99), try to match by name
+        if (countryCode === '-99') {
+            const geoJsonName = (
+                feature.properties.name ||
+                feature.properties.NAME ||
+                feature.properties.admin ||
+                feature.properties.ADMIN ||
+                ''
+            ).toUpperCase();
+            
+            if (geoJsonName) {
+                // Try exact match first with the special key format
+                const nameKey = `-99:${geoJsonName}`;
+                const exactMatch = this.countryDataMap.get(nameKey);
+                if (exactMatch) {
+                    return exactMatch;
+                }
+                
+                // Try partial matching - find a CSV name that matches the GeoJSON name
+                for (const [key, value] of this.countryDataMap.entries()) {
+                    if (key.startsWith('-99:')) {
+                        const csvName = key.substring(4); // Remove "-99:" prefix
+                        if (geoJsonName.includes(csvName) || csvName.includes(geoJsonName)) {
+                            return value;
+                        }
+                    }
+                }
+            }
+            
+            // Fall back to regular lookup
+            return this.countryDataMap.get(countryCode);
+        }
+        
+        // Regular country lookup
+        return this.countryDataMap.get(countryCode);
+    }
+
+    /**
      * Get country name from feature
      */
     getCountryName(feature) {
         const countryCode = this.getCountryCode(feature);
-        const countryData = this.countryDataMap?.get(countryCode);
+        const countryData = this.getCountryData(feature, countryCode);
         
         if (countryData && countryData.country_name) {
             return countryData.country_name;
@@ -218,7 +263,7 @@ export class MapComponent {
         
         const countryCode = this.getCountryCode(feature);
         const countryName = this.getCountryName(feature);
-        const countryData = this.countryDataMap?.get(countryCode);
+        const countryData = this.getCountryData(feature, countryCode);
         
         this.selectedCountry = {
             code: countryCode,
@@ -321,7 +366,7 @@ export class MapComponent {
         
         // Update selected country and trigger callback immediately
         const countryName = this.getCountryName(feature);
-        const countryData = this.countryDataMap?.get(countryCode);
+        const countryData = this.getCountryData(feature, countryCode);
         
         this.selectedCountry = {
             code: countryCode,
