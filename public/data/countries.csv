@@ -1,259 +1,270 @@
-country_code,country_name,color,pattern,status,reason,additional_info
--99,Akrotiri Sovereign Base Area,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Ashmore and Cartier Islands,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Bajo Nuevo Bank (Petrel Is.),#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Baykonur Cosmodrome,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Bir Tawil,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Brazilian Island,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Clipperton Island,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Coral Sea Islands,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Cyprus No Mans Area,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Dhekelia Sovereign Base Area,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,France,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Indian Ocean Territories,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Kosovo,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Northern Cyprus,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Norway,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Scarborough Reef,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Serranilla Bank,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Siachen Glacier,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Somaliland,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Southern Patagonian Ice Field,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,Spratly Islands,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
--99,US Naval Base Guantanamo Bay,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
-ABW,Aruba,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-AFG,Afghanistan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-AGO,Angola,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-AIA,Anguilla,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ALA,Aland,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ALB,Albania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-AND,Andorra,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ARE,United Arab Emirates,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-ARG,Argentina,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ARM,Armenia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ASM,American Samoa,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ATA,Antarctica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ATF,French Southern and Antarctic Lands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ATG,Antigua and Barbuda,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-AUS,Australia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-AUT,Austria,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-AZE,Azerbaijan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-BDI,Burundi,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BEL,Belgium,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-BEN,Benin,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BFA,Burkina Faso,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BGD,Bangladesh,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BGR,Bulgaria,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BHR,Bahrain,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-BHS,The Bahamas,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BIH,Bosnia and Herzegovina,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BLM,Saint Barthelemy,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BLR,Belarus,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-BLZ,Belize,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-BMU,Bermuda,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-BOL,Bolivia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BRA,Brazil,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-BRB,Barbados,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-BRN,Brunei,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-BTN,Bhutan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-BWA,Botswana,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CAF,Central African Republic,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CAN,Canada,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CHE,Switzerland,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-CHL,Chile,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-CHN,China,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-CIV,Ivory Coast,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CMR,Cameroon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-COD,Democratic Republic of the Congo,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-COG,Republic of the Congo,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-COK,Cook Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-COL,Colombia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-COM,Comoros,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-CPV,Cabo Verde,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-CRI,Costa Rica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CUB,Cuba,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CUW,Curaçao,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-CYM,Cayman Islands,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-CYP,Cyprus,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-CZE,Czechia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-DEU,Germany,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-DJI,Djibouti,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-DMA,Dominica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-DNK,Denmark,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-DOM,Dominican Republic,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-DZA,Algeria,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ECU,Ecuador,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-EGY,Egypt,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ERI,Eritrea,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-ESH,Western Sahara,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ESP,Spain,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-EST,Estonia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ETH,Ethiopia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-FIN,Finland,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-FJI,Fiji,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-FLK,Falkland Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-FRO,Faroe Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-FSM,Federated States of Micronesia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GAB,Gabon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GBR,United Kingdom,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-GEO,Georgia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-GGY,Guernsey,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-GHA,Ghana,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GIB,Gibraltar,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GIN,Guinea,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GMB,Gambia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GNB,Guinea-Bissau,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-GNQ,Equatorial Guinea,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GRC,Greece,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GRD,Grenada,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-GRL,Greenland,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-GTM,Guatemala,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-GUM,Guam,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-GUY,Guyana,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-HKG,Hong Kong S.A.R.,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-HMD,Heard Island and McDonald Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-HND,Honduras,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-HRV,Croatia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-HTI,Haiti,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-HUN,Hungary,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-IDN,Indonesia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-IMN,Isle of Man,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-IND,India,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-IOT,British Indian Ocean Territory,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-IRL,Ireland,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-IRN,Iran,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-IRQ,Iraq,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ISL,Iceland,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ISR,Israel,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-ITA,Italy,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-JAM,Jamaica,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-JEY,Jersey,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-JOR,Jordan,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-JPN,Japan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KAZ,Kazakhstan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KEN,Kenya,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KGZ,Kyrgyzstan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KHM,Cambodia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KIR,Kiribati,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KNA,Saint Kitts and Nevis,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KOR,South Korea,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-KWT,Kuwait,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LAO,Laos,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LBN,Lebanon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LBR,Liberia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LBY,Libya,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-LCA,Saint Lucia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LIE,Liechtenstein,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-LKA,Sri Lanka,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LSO,Lesotho,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-LTU,Lithuania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-LUX,Luxembourg,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-LVA,Latvia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MAC,Macao S.A.R,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-MAF,Saint Martin,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MAR,Morocco,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MCO,Monaco,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-MDA,Moldova,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MDG,Madagascar,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MDV,Maldives,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MEX,Mexico,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MHL,Marshall Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MKD,North Macedonia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MLI,Mali,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MLT,Malta,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MMR,Myanmar,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-MNE,Montenegro,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MNG,Mongolia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MNP,Northern Mariana Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MOZ,Mozambique,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MRT,Mauritania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MSR,Montserrat,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-MUS,Mauritius,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MWI,Malawi,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-MYS,Malaysia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-NAM,Namibia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-NCL,New Caledonia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-NER,Niger,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-NFK,Norfolk Island,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-NGA,Nigeria,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-NIC,Nicaragua,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-NIU,Niue,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-NLD,Netherlands,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-NPL,Nepal,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-NRU,Nauru,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-NZL,New Zealand,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-OMN,Oman,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-PAK,Pakistan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-PAN,Panama,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PCN,Pitcairn Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PER,Peru,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PHL,Philippines,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-PLW,Palau,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PNG,Papua New Guinea,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-POL,Poland,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PRI,Puerto Rico,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PRK,North Korea,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-PRT,Portugal,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-PRY,Paraguay,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-PSE,Palestine,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-PYF,French Polynesia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-QAT,Qatar,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-ROU,Romania,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-RUS,Russia,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-RWA,Rwanda,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SAU,Saudi Arabia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SDN,Sudan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-SEN,Senegal,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SGP,Singapore,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-SGS,South Georgia and the Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SHN,Saint Helena,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SLB,Solomon Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SLE,Sierra Leone,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SLV,El Salvador,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SMR,San Marino,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SOM,Somalia,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-SPM,Saint Pierre and Miquelon,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SRB,Republic of Serbia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SSD,South Sudan,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-STP,São Tomé and Principe,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SUR,Suriname,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SVK,Slovakia,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SVN,Slovenia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SWE,Sweden,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SWZ,eSwatini,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SXM,Sint Maarten,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-SYC,Seychelles,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-SYR,Syria,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-TCA,Turks and Caicos Islands,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-TCD,Chad,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TGO,Togo,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-THA,Thailand,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TJK,Tajikistan,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TKM,Turkmenistan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-TLS,East Timor,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TON,Tonga,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TTO,Trinidad and Tobago,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TUN,Tunisia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TUR,Turkey,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TUV,Tuvalu,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TWN,Taiwan,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-TZA,United Republic of Tanzania,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-UGA,Uganda,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-UKR,Ukraine,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-UMI,United States Minor Outlying Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-URY,Uruguay,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
-USA,United States of America,#3498DB,diagonal-stripe,exemption,Standing exemption for business travel,Pre-approved for business travelers. Apply through HR portal.
-UZB,Uzbekistan,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-VAT,Vatican,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-VCT,Saint Vincent and the Grenadines,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-VEN,Venezuela,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-VGB,British Virgin Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-VIR,United States Virgin Islands,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-VNM,Vietnam,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-VUT,Vanuatu,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-WLF,Wallis and Futuna,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-WSM,Samoa,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-YEM,Yemen,#EC1B3C,,red,High risk - travel advisory in effect,Essential travel only with approval. Consult security team.
-ZAF,South Africa,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ZMB,Zambia,#F39C12,,amber,Medium risk - additional requirements,Vaccination/testing may be required. Check latest entry requirements.
-ZWE,Zimbabwe,#2ECC71,,green,Low risk - standard travel permitted,Follow standard travel procedures. Check visa requirements.
+country_code,country_name,alternate_names,color,pattern,status,reason,additional_info
+-99,Akrotiri Sovereign Base Area,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Ashmore and Cartier Islands,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Bajo Nuevo Bank (Petrel Is.),,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Baykonur Cosmodrome,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Bir Tawil,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Brazilian Island,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Clipperton Island,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Coral Sea Islands,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Cyprus No Mans Area,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Dhekelia Sovereign Base Area,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Indian Ocean Territories,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Kosovo,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Northern Cyprus,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Scarborough Reef,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Serranilla Bank,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Siachen Glacier,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Somaliland,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Southern Patagonian Ice Field,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Spratly Islands,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,US Naval Base Guantanamo Bay,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,French Disputed Territory,Clipperton Island,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Norwegian Disputed Territory,Svalbard Disputed Areas,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+-99,Disputed Territory,,#EC1B3C,,red,Travel restricted - disputed territory,Check with legal/diplomatic team before any travel
+ABW,Aruba,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+AFG,Afghanistan,,#EC1B3C,,red,Active conflict zone with significant security threats and state collapse,Essential travel only with executive approval. All system access blocked
+AGO,Angola,,#EC1B3C,,red,Political instability and security concerns in certain regions,Essential travel only with executive approval. All system access blocked
+AIA,Anguilla,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ALA,Aland,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+ALB,Albania,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+AND,Andorra,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ARE,United Arab Emirates,UAE,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ARG,Argentina,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ARM,Armenia,,#EC1B3C,,red,Geopolitical tensions and proximity to conflict zones,Essential travel only with executive approval. All system access blocked
+ASM,American Samoa,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ATA,Antarctica,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ATF,French Southern and Antarctic Lands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ATG,Antigua and Barbuda,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+AUS,Australia,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+AUT,Austria,,#F39C12,,amber,Foreign intelligence service operations and local legal framework present moderate risks,Partial system access allowed. Brief security team before travel
+AZE,Azerbaijan,,#EC1B3C,,red,Authoritarian governance and regional security concerns,Essential travel only with executive approval. All system access blocked
+BDI,Burundi,,#EC1B3C,,red,Political instability and security risks,Essential travel only with executive approval. All system access blocked
+BEL,Belgium,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+BEN,Benin,,#EC1B3C,,red,Security concerns and regional instability,Essential travel only with executive approval. All system access blocked
+BES,Bonaire Sint Eustatius and Saba,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BFA,Burkina Faso,,#EC1B3C,,red,Active terrorism threat and political instability,Essential travel only with executive approval. All system access blocked
+BGD,Bangladesh,,#EC1B3C,,red,Political tensions and security vulnerabilities,Essential travel only with executive approval. All system access blocked
+BGR,Bulgaria,,#F39C12,,amber,EU member state with residual security considerations,Partial system access allowed with security clearance
+BHR,Bahrain,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BHS,The Bahamas,Bahamas,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BIH,Bosnia and Herzegovina,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BLM,Saint Barthelemy,St Barthelemy,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BLR,Belarus,Belorussia,#EC1B3C,,red,Authoritarian regime closely aligned with adversarial states,Essential travel only with executive approval. All system access blocked
+BLZ,Belize,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BMU,Bermuda,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BOL,Bolivia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BRA,Brazil,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BRB,Barbados,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BRN,Brunei,Brunei Darussalam,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BTN,Bhutan,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+BWA,Botswana,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CAF,Central African Republic,,#EC1B3C,,red,Severe security situation with active conflict,Essential travel only with executive approval. All system access blocked
+CAN,Canada,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+CHE,Switzerland,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+CHL,Chile,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CHN,China,People's Republic of China;PRC,#EC1B3C,,red,Extensive surveillance infrastructure and adversarial intelligence operations,Essential travel only with executive approval. All system access blocked
+CIV,Ivory Coast,Cote d'Ivoire;Côte d'Ivoire,#EC1B3C,,red,Security concerns and regional instability,Essential travel only with executive approval. All system access blocked
+CMR,Cameroon,,#EC1B3C,,red,Terrorism threat and regional conflict spillover,Essential travel only with executive approval. All system access blocked
+COD,Democratic Republic of the Congo,DR Congo;DRC;Congo-Kinshasa,#EC1B3C,,red,Active conflict zones and severe security situation,Essential travel only with executive approval. All system access blocked
+COG,Republic of the Congo,Congo;Congo-Brazzaville,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+COK,Cook Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+COL,Colombia,,#EC1B3C,,red,Security risks related to organized crime and regional instability,Essential travel only with executive approval. All system access blocked
+COM,Comoros,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CPV,Cabo Verde,Cape Verde,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CRI,Costa Rica,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CUB,Cuba,,#EC1B3C,,red,Adversarial state with limited diplomatic relations,Essential travel only with executive approval. All system access blocked
+CUW,Curaçao,Curacao,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CYM,Cayman Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+CYP,Cyprus,Republic of Cyprus,#F39C12,,amber,Complex jurisdictional situation with divided territory,Partial system access allowed with security clearance
+CZE,Czechia,Czech Republic,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+DEU,Germany,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+DJI,Djibouti,,#EC1B3C,,red,Regional security concerns and military presence,Essential travel only with executive approval. All system access blocked
+DMA,Dominica,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+DNK,Denmark,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+DOM,Dominican Republic,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+DZA,Algeria,,#EC1B3C,,red,Security concerns and regional terrorism threat,Essential travel only with executive approval. All system access blocked
+ECU,Ecuador,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+EGY,Egypt,,#EC1B3C,,red,Political instability and terrorism threat,Essential travel only with executive approval. All system access blocked
+ERI,Eritrea,,#EC1B3C,,red,Authoritarian regime with severe restrictions,Essential travel only with executive approval. All system access blocked
+ESH,Western Sahara,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ESP,Spain,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+EST,Estonia,,#F39C12,,amber,EU and NATO member with residual security considerations,Partial system access allowed with security clearance
+ETH,Ethiopia,,#EC1B3C,,red,Active conflict in certain regions and political tensions,Essential travel only with executive approval. All system access blocked
+FIN,Finland,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+FJI,Fiji,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+FLK,Falkland Islands,Malvinas,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+FRA,France,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+FRO,Faroe Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+FSM,Federated States of Micronesia,Micronesia,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GAB,Gabon,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GBR,United Kingdom,UK;Great Britain;Britain,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+GEO,Georgia,,#EC1B3C,,red,Geopolitical tensions and territorial disputes,Essential travel only with executive approval. All system access blocked
+GGY,Guernsey,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GHA,Ghana,,#EC1B3C,,red,Security concerns in certain regions,Essential travel only with executive approval. All system access blocked
+GIB,Gibraltar,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GIN,Guinea,,#EC1B3C,,red,Political instability and security risks,Essential travel only with executive approval. All system access blocked
+GLP,Guadeloupe,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GMB,Gambia,The Gambia,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GNB,Guinea-Bissau,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GNQ,Equatorial Guinea,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GRC,Greece,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+GRD,Grenada,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GRL,Greenland,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GTM,Guatemala,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GUF,French Guiana,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GUM,Guam,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+GUY,Guyana,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+HKG,Hong Kong S.A.R.,Hong Kong;Hongkong,#EC1B3C,,red,Extensive surveillance infrastructure and integration with PRC security apparatus,Essential travel only with executive approval. All system access blocked
+HMD,Heard Island and McDonald Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+HND,Honduras,,#EC1B3C,,red,High crime rates and security concerns,Essential travel only with executive approval. All system access blocked
+HRV,Croatia,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+HTI,Haiti,,#EC1B3C,,red,Severe security situation and political instability,Essential travel only with executive approval. All system access blocked
+HUN,Hungary,,#F39C12,,amber,EU and NATO member with evolving security posture,Partial system access allowed with security clearance
+IDN,Indonesia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+IMN,Isle of Man,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+IND,India,,#EC1B3C,,red,Complex geopolitical positioning and security considerations,Essential travel only with executive approval. All system access blocked
+IOT,British Indian Ocean Territory,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+IRL,Ireland,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+IRN,Iran,,#EC1B3C,,red,Adversarial state with severe security concerns,Essential travel only with executive approval. All system access blocked
+IRQ,Iraq,,#EC1B3C,,red,Active conflict zones and severe security situation,Essential travel only with executive approval. All system access blocked
+ISL,Iceland,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+ISR,Israel,,#EC1B3C,,red,Active conflict zone and regional security tensions,Essential travel only with executive approval. All system access blocked
+ITA,Italy,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+JAM,Jamaica,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+JEY,Jersey,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+JOR,Jordan,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+JPN,Japan,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+KAZ,Kazakhstan,,#EC1B3C,,red,Geopolitical positioning and regional security considerations,Essential travel only with executive approval. All system access blocked
+KEN,Kenya,,#EC1B3C,,red,Terrorism threat and regional security concerns,Essential travel only with executive approval. All system access blocked
+KGZ,Kyrgyzstan,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+KHM,Cambodia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+KIR,Kiribati,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+KNA,Saint Kitts and Nevis,St Kitts and Nevis,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+KOR,South Korea,Republic of Korea;Korea,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+KWT,Kuwait,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+LAO,Laos,Lao PDR,#EC1B3C,,red,Authoritarian governance and limited transparency,Essential travel only with executive approval. All system access blocked
+LBN,Lebanon,,#EC1B3C,,red,Political instability and security concerns,Essential travel only with executive approval. All system access blocked
+LBR,Liberia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+LBY,Libya,,#EC1B3C,,red,Active conflict and state fragmentation,Essential travel only with executive approval. All system access blocked
+LCA,Saint Lucia,St Lucia,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+LIE,Liechtenstein,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+LKA,Sri Lanka,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+LSO,Lesotho,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+LTU,Lithuania,,#F39C12,,amber,EU and NATO member with residual security considerations,Partial system access allowed with security clearance
+LUX,Luxembourg,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+LVA,Latvia,,#F39C12,,amber,EU and NATO member with residual security considerations,Partial system access allowed with security clearance
+MAC,Macao S.A.R,Macau;Macao,#EC1B3C,,red,Integration with PRC security apparatus and surveillance infrastructure,Essential travel only with executive approval. All system access blocked
+MAF,Saint Martin,St Martin,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MAR,Morocco,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MCO,Monaco,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MDA,Moldova,Republic of Moldova,#EC1B3C,,red,Geopolitical tensions and unresolved territorial disputes,Essential travel only with executive approval. All system access blocked
+MDG,Madagascar,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MDV,Maldives,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MEX,Mexico,,#EC1B3C,,red,Significant security concerns related to organized crime,Essential travel only with executive approval. All system access blocked
+MHL,Marshall Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MKD,North Macedonia,Macedonia,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MLI,Mali,,#EC1B3C,,red,Active terrorism and insurgency threat,Essential travel only with executive approval. All system access blocked
+MLT,Malta,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+MMR,Myanmar,Burma,#EC1B3C,,red,Authoritarian regime with significant security and surveillance risks,Essential travel only with executive approval. All system access blocked
+MNE,Montenegro,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MNG,Mongolia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MNP,Northern Mariana Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MOZ,Mozambique,,#EC1B3C,,red,Terrorism threat and security concerns in certain regions,Essential travel only with executive approval. All system access blocked
+MRT,Mauritania,,#EC1B3C,,red,Terrorism threat and security concerns,Essential travel only with executive approval. All system access blocked
+MSR,Montserrat,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MTQ,Martinique,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MUS,Mauritius,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MWI,Malawi,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MYS,Malaysia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+MYT,Mayotte,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NAM,Namibia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NCL,New Caledonia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NER,Niger,,#EC1B3C,,red,Severe terrorism threat and security situation,Essential travel only with executive approval. All system access blocked
+NFK,Norfolk Island,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NGA,Nigeria,,#EC1B3C,,red,Significant terrorism threat and security concerns,Essential travel only with executive approval. All system access blocked
+NIC,Nicaragua,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NIU,Niue,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NLD,Netherlands,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+NOR,Norway,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+NPL,Nepal,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NRU,Nauru,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+NZL,New Zealand,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+OMN,Oman,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PAK,Pakistan,,#EC1B3C,,red,Significant terrorism threat and security concerns,Essential travel only with executive approval. All system access blocked
+PAN,Panama,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PCN,Pitcairn Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PER,Peru,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PHL,Philippines,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PLW,Palau,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PNG,Papua New Guinea,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+POL,Poland,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+PRI,Puerto Rico,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PRK,North Korea,Democratic People's Republic of Korea;DPRK,#EC1B3C,,red,Adversarial state with severe restrictions and security concerns,Essential travel only with executive approval. All system access blocked
+PRT,Portugal,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+PRY,Paraguay,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+PSE,Palestine,Palestinian Territories;Occupied Palestinian Territories;West Bank;Gaza,#EC1B3C,,red,Active conflict zone and severe security situation,Essential travel only with executive approval. All system access blocked
+PYF,French Polynesia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+QAT,Qatar,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+REU,Reunion,Réunion,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ROU,Romania,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+RUS,Russia,Russian Federation,#EC1B3C,,red,Adversarial state with extensive surveillance and intelligence operations,Essential travel only with executive approval. All system access blocked
+RWA,Rwanda,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SAU,Saudi Arabia,,#EC1B3C,,red,Security concerns and legal framework considerations,Essential travel only with executive approval. All system access blocked
+SDN,Sudan,,#EC1B3C,,red,Active conflict and severe security situation,Essential travel only with executive approval. All system access blocked
+SEN,Senegal,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SGP,Singapore,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SGS,South Georgia and the Islands,South Georgia and the South Sandwich Islands,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SHN,Saint Helena,St Helena,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SJM,Svalbard and Jan Mayen,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SLB,Solomon Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SLE,Sierra Leone,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SLV,El Salvador,Salvador,#EC1B3C,,red,High crime rates and security concerns,Essential travel only with executive approval. All system access blocked
+SMR,San Marino,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SOM,Somalia,,#EC1B3C,,red,Active conflict and state fragmentation with severe security risks,Essential travel only with executive approval. All system access blocked
+SPM,Saint Pierre and Miquelon,St Pierre and Miquelon,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SRB,Serbia,Republic of Serbia,#EC1B3C,,red,Complex geopolitical positioning and regional tensions,Essential travel only with executive approval. All system access blocked
+SSD,South Sudan,,#EC1B3C,,red,Active conflict and humanitarian crisis,Essential travel only with executive approval. All system access blocked
+STP,São Tomé and Principe,Sao Tome and Principe,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SUR,Suriname,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SVK,Slovakia,Slovak Republic,#F39C12,,amber,EU and NATO member with residual security considerations,Partial system access allowed with security clearance
+SVN,Slovenia,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+SWE,Sweden,,#2ECC71,,green,Risk of compromise is substantially similar to that while you are not travelling,Follow standard travel procedures
+SWZ,eSwatini,Swaziland,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SXM,Sint Maarten,St Maarten,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SYC,Seychelles,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+SYR,Syria,,#EC1B3C,,red,Active conflict zone with severe security situation,Essential travel only with executive approval. All system access blocked
+TCA,Turks and Caicos Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TCD,Chad,,#EC1B3C,,red,Active conflict and terrorism threat,Essential travel only with executive approval. All system access blocked
+TGO,Togo,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+THA,Thailand,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TJK,Tajikistan,,#EC1B3C,,red,Security concerns and regional instability,Essential travel only with executive approval. All system access blocked
+TKL,Tokelau,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TKM,Turkmenistan,,#EC1B3C,,red,Authoritarian regime with severe restrictions,Essential travel only with executive approval. All system access blocked
+TLS,East Timor,Timor-Leste,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TON,Tonga,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TTO,Trinidad and Tobago,,#EC1B3C,,red,Security concerns and high crime rates,Essential travel only with executive approval. All system access blocked
+TUN,Tunisia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TUR,Turkey,Türkiye,#EC1B3C,,red,Complex geopolitical positioning and security considerations,Essential travel only with executive approval. All system access blocked
+TUV,Tuvalu,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+TWN,Taiwan,Chinese Taipei,#EC1B3C,,red,Geopolitical tensions and potential conflict zone,Essential travel only with executive approval. All system access blocked
+TZA,Tanzania,United Republic of Tanzania,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+UGA,Uganda,,#EC1B3C,,red,Security concerns and regional tensions,Essential travel only with executive approval. All system access blocked
+UKR,Ukraine,,#2ECC71,diagonal-stripe,exemption,Countries in this category would typically be categorised differently but we have made a standing exemption,Active conflict zone with strategic partnership importance. Special authorization required
+UMI,United States Minor Outlying Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+URY,Uruguay,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+USA,United States of America,USA;US;United States,#F39C12,,amber,ITAR compliance requirements restrict certain activities,Additional authorization required for system access. Consult legal team
+UZB,Uzbekistan,,#EC1B3C,,red,Authoritarian governance and regional security considerations,Essential travel only with executive approval. All system access blocked
+VAT,Vatican,Vatican City,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+VCT,Saint Vincent and the Grenadines,St Vincent and the Grenadines,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+VEN,Venezuela,,#EC1B3C,,red,Severe political and economic crisis with security concerns,Essential travel only with executive approval. All system access blocked
+VGB,British Virgin Islands,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+VIR,United States Virgin Islands,US Virgin Islands,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+VNM,Vietnam,,#EC1B3C,,red,Authoritarian governance with surveillance concerns,Essential travel only with executive approval. All system access blocked
+VUT,Vanuatu,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+WLF,Wallis and Futuna,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+WSM,Samoa,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+YEM,Yemen,,#EC1B3C,,red,Active conflict zone with severe security situation,Essential travel only with executive approval. All system access blocked
+ZAF,South Africa,,#EC1B3C,,red,Security concerns and infrastructure challenges,Essential travel only with executive approval. All system access blocked
+ZMB,Zambia,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance
+ZWE,Zimbabwe,,#F39C12,,amber,No specific travel guidance available for this location,Partial system access allowed with security clearance

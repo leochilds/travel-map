@@ -192,7 +192,11 @@ export class MapComponent {
             return null;
         }
         
-        // For disputed territories (code -99), try to match by name
+        // First, try to find a proper country code (not -99)
+        // This ensures that even if GeoJSON has bad data, we prioritize real country codes
+        const properCountryCodes = ['FRA', 'NOR', 'GBR', 'DEU', 'USA', 'CAN', 'AUS', 'NZL', 'ESP', 'ITA', 'PRT', 'BEL', 'NLD', 'CHE', 'SWE', 'DNK', 'FIN', 'POL', 'CZE', 'GRC', 'IRL', 'AUT', 'ROU', 'HRV', 'SVN', 'ISL', 'LIE', 'LUX', 'MLT'];
+        
+        // Check if feature name/admin matches known countries and code is -99
         if (countryCode === '-99') {
             const geoJsonName = (
                 feature.properties.name ||
@@ -202,6 +206,17 @@ export class MapComponent {
                 ''
             ).toUpperCase();
             
+            // Check if this might be a major country misidentified as -99
+            for (const properCode of properCountryCodes) {
+                const properData = this.countryDataMap.get(properCode);
+                if (properData && geoJsonName.includes(properData.country_name.toUpperCase())) {
+                    // Found a match! Use the proper country data instead
+                    console.warn(`GeoJSON feature "${geoJsonName}" has code -99 but matches ${properCode}. Using proper country data.`);
+                    return properData;
+                }
+            }
+            
+            // It's a real disputed territory - try to match by name
             if (geoJsonName) {
                 // Try exact match first with the special key format
                 const nameKey = `-99:${geoJsonName}`;
@@ -221,11 +236,11 @@ export class MapComponent {
                 }
             }
             
-            // Fall back to regular lookup
+            // Fall back to generic disputed territory lookup
             return this.countryDataMap.get(countryCode);
         }
         
-        // Regular country lookup
+        // Regular country lookup - code is not -99
         return this.countryDataMap.get(countryCode);
     }
 
